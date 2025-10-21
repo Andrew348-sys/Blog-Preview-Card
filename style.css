@@ -1,0 +1,71 @@
+body {
+    background-color: rgb(230, 198, 38);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    width: 20rem;
+    border-radius: 1rem;
+    padding: 1.2rem;
+    box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.tag {
+    background-color: rgb(230, 198, 38);
+    color: black;
+    font-weight: bold;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.3rem;
+    display: inline-block;
+    margin-bottom: 0.7rem;
+    font-size: 0.7rem;
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.date {
+    color: hsl(0, 0%, 30%);
+    margin-bottom: 0.5rem;
+    font-size: 0.75rem;
+
+}
+
+.description {
+    font-size: 0.75rem;
+    color: hsl(0, 0%, 50%);
+    line-height: 1.4;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.author-image {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+}
+
+.author-name {
+    font-weight: bold;
+    font-size: 0.75rem;
+}
